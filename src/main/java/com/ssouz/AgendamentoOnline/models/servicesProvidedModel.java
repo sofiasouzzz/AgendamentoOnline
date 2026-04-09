@@ -4,7 +4,7 @@ import java.math.BigDecimal;
 import java.util.UUID;
 
 public class servicesProvidedModel {
-    private UUID serviceId;
+    private final UUID serviceId;
     private String serviceName;
     private int servicePeriod;
     private BigDecimal serviceValue;

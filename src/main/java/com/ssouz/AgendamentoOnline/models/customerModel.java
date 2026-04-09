@@ -3,7 +3,7 @@ package com.ssouz.AgendamentoOnline.models;
 import java.util.UUID;
 
 public class customerModel implements peopleModel {
-    private UUID id;
+    private final UUID id;
     private String name;
     private String phone;
 
