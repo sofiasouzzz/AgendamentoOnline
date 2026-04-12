@@ -1,29 +1,21 @@
 package com.ssouz.AgendamentoOnline.services;
 
-public class productService extends crudService {
+public class productService implements crudService {
 
-    @Override
-    <T> T add() {
-        // TODO Auto-generated method stub
-        throw new UnsupportedOperationException("Unimplemented method 'addPeople'");
+
+    public <T> T add() {
+        return null;
     }
 
-    @Override
-    <T> T read() {
-        // TODO Auto-generated method stub
-        throw new UnsupportedOperationException("Unimplemented method 'readPeople'");
+    public <T> T read() {
+        return null;
     }
 
-    @Override
-    boolean update() {
-        // TODO Auto-generated method stub
-        throw new UnsupportedOperationException("Unimplemented method 'updatePeople'");
+    public boolean update() {
+        return false;
     }
 
-    @Override
-    boolean delete() {
-        // TODO Auto-generated method stub
-        throw new UnsupportedOperationException("Unimplemented method 'deletePeople'");
+    public boolean delete() {
+        return false;
     }
-    
 }
