@@ -1,20 +1,33 @@
 package com.ssouz.AgendamentoOnline.models;
 
+import jakarta.persistence.Entity;
+import jakarta.persistence.GeneratedValue;
+import jakarta.persistence.GenerationType;
+import jakarta.persistence.Id;
 import java.util.UUID;
 
-public class customerModel implements peopleModel {
-    private final UUID id;
+@Entity
+public class Customer implements Person {
+    @Id
+    @GeneratedValue(strategy = GenerationType.AUTO)
+    private UUID id;
     private String name;
     private String phone;
 
-    public customerModel(String name, String phone) {
+    public Customer() {
+    }
+
+    public Customer(String name, String phone) {
         this.name = name;
         this.phone = phone;
-        id = UUID.randomUUID();
     }
 
     public UUID getId() {
         return id;
+    }
+
+    public void setId(UUID id) {
+        this.id = id;
     }
 
     public String getName() {

@@ -1,26 +1,36 @@
 package com.ssouz.AgendamentoOnline.models;
 
+import jakarta.persistence.Entity;
+import jakarta.persistence.GeneratedValue;
+import jakarta.persistence.GenerationType;
+import jakarta.persistence.Id;
 import java.math.BigDecimal;
 import java.util.UUID;
 
-public class servicesProvidedModel {
-    private final UUID serviceId;
+@Entity
+public class ServiceProvided {
+    @Id
+    @GeneratedValue(strategy = GenerationType.AUTO)
+    private UUID serviceId;
     private String serviceName;
     private int servicePeriod;
     private BigDecimal serviceValue;
 
+    public ServiceProvided() {
+    }
 
-    
-    public servicesProvidedModel(String serviceName, int servicePeriod, BigDecimal serviceValue) {
+    public ServiceProvided(String serviceName, int servicePeriod, BigDecimal serviceValue) {
         this.serviceName = serviceName;
         this.servicePeriod = servicePeriod;
         this.serviceValue = serviceValue;
-        serviceId = UUID.randomUUID();
     }
 
-    
     public UUID getServiceId() {
         return serviceId;
+    }
+
+    public void setServiceId(UUID serviceId) {
+        this.serviceId = serviceId;
     }
     
     public String getServiceName() {
@@ -41,8 +51,5 @@ public class servicesProvidedModel {
     public void setServiceValue(BigDecimal serviceValue) {
         this.serviceValue = serviceValue;
     }
-
-
-  
 
 }
